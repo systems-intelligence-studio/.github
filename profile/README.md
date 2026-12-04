@@ -1,25 +1,29 @@
 # Systems Intelligence Studio
 
-We design, build and operate systems that turn data into reliable decisions.
+**We design, build and run the data, AI and software systems that organizations use to decide.**
 
 Our direction is superintelligent systems that serve the people who decide.
-Today that means data and AI systems that run in production, show their
-evidence and leave every decision to a person.
+Today that means systems in production that show their evidence, with a person
+accountable for every decision that matters.
 
-## Work you can inspect
+## What we do
+
+- **Data & AI strategy and leadership.** Strategy, governance, architecture and
+  vendor decisions, with delivery overseen to the end.
+- **Readiness assessments.** Is your data, your AI and your governance ready? A
+  scored assessment and a roadmap.
+- **Decision systems.** Data platforms, software and AI agents built end to
+  end, with evidence for every result.
+- **Markets intelligence.** Evidence-graded research on the S&P 500, the
+  Nasdaq-100 and Bitcoin.
+
+## Work in public
 
 | Project | What it does | See it |
 | --- | --- | --- |
-| TSIP core | Evidence-graded statistics on how the S&P 500, the Nasdaq-100 and Bitcoin move through time and price levels | [Live site](https://cssaritama.github.io/tsip-core/) · [Code](https://github.com/cssaritama/tsip-core) |
-| Service Recovery Lab | Journey-level incident recovery with a bounded on-call agent, OpenTelemetry evidence and verified outcomes | [Live demo](https://service-recovery-lab.cssaritama.workers.dev) · [Code](https://github.com/cssaritama/Service-Recovery-Lab) |
+| TSIP | Evidence-graded statistics on how the S&P 500, the Nasdaq-100 and Bitcoin move through time and price levels | [Live site](https://cssaritama.github.io/tsip-core/) · [Code](https://github.com/cssaritama/tsip-core) |
+| Service Recovery Lab | Incident recovery with a bounded on-call agent: it acts within limits a person sets, and every action leaves evidence | [Live demo](https://service-recovery-lab.cssaritama.workers.dev) · [Code](https://github.com/cssaritama/Service-Recovery-Lab) |
 
-## How we work
+## Contact
 
-- A written specification before the code.
-- An independent review before a change counts as done.
-- A verification record behind every result we claim.
-- Nothing published that a repository cannot show.
-
-## Who leads it
-
-Systems Intelligence Studio is led by [Carlos Saritama](https://github.com/cssaritama).
+The studio is led by [Carlos Saritama](https://github.com/cssaritama).
