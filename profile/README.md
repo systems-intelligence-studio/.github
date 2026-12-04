@@ -26,4 +26,4 @@ accountable for every decision that matters.
 
 ## Contact
 
-The studio is led by [Carlos Saritama](https://github.com/cssaritama).
+The studio is led by [Carlos Saritama](https://github.com/cssaritama). Write to him on [LinkedIn](https://www.linkedin.com/in/carlos-saritama/).
